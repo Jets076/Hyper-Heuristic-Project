@@ -1,0 +1,11 @@
+NAME : understanding_instance
+COMMENT : instance for the exam
+BUS_DEPOT_LOCATION
+-2 0
+POINTS_OF_INTEREST
+0 1
+-1 1
+-1 0
+0 0
+1 0
+EOF
